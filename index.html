@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Prompt Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>✨ AI Prompt Generator</h1>
+            <p>Create smart and effective AI prompts easily!</p>
+        </header>
+
+        <main class="generator">
+
+            <h2>Build Your Prompt</h2>
+            <p class="subtitle">
+                Fill in the details below to generate your AI prompt.
+            </p>
+
+            <div class="input-group">
+                <label for="role">ROLE</label>
+                <input type="text" id="role"
+                placeholder="Example: Digital Marketing Expert">
+            </div>
+
+            <div class="input-group">
+                <label for="task">TASK</label>
+                <textarea id="task"
+                placeholder="What should AI do?"></textarea>
+            </div>
+
+            <div class="input-group">
+                <label for="context">CONTEXT</label>
+                <textarea id="context"
+                placeholder="Provide background information..."></textarea>
+            </div>
+
+            <div class="input-group">
+                <label for="constraints">CONSTRAINTS</label>
+                <textarea id="constraints"
+                placeholder="Example: Use simple English, under 100 words"></textarea>
+            </div>
+
+            <div class="input-group">
+                <label for="format">OUTPUT FORMAT</label>
+                <select id="format">
+                    <option value="">Select output format</option>
+                    <option value="Paragraph">Paragraph</option>
+                    <option value="Bullet Points">Bullet Points</option>
+                    <option value="Table">Table</option>
+                    <option value="JSON">JSON</option>
+                    <option value="Markdown">Markdown</option>
+                    <option value="HTML">HTML</option>
+                </select>
+            </div>
+
+            <div class="buttons">
+                <button class="generate-btn" onclick="generatePrompt()">
+                    ✨ Generate Prompt
+                </button>
+
+                <button class="clear-btn" onclick="clearPrompt()">
+                    Clear All
+                </button>
+            </div>
+
+            <div class="sample">
+                <h3>💡 Sample Prompt</h3>
+                <p>
+                    Act as a Digital Marketing Expert.
+                    Create an Instagram caption for a new smartwatch
+                    targeting college students. Use simple and attractive
+                    language, limit it to 50 words, and include 5 hashtags.
+                    Provide the output in paragraph format.
+                </p>
+            </div>
+
+            <div class="output-section">
+                <h2>Generated Prompt</h2>
+
+                <textarea id="output"
+                placeholder="Your generated prompt will appear here..."
+                readonly></textarea>
+
+                <button class="copy-btn" onclick="copyPrompt()">
+                    📋 Copy Prompt
+                </button>
+            </div>
+
+        </main>
+
+        <footer>
+            <p>© 2026 AI Prompt Generator | Designed for Students</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
